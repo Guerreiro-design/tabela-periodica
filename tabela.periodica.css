@@ -1,0 +1,86 @@
+
+*{margin: 0; }
+table {
+    width: 100%;
+    height: 100vh;
+    gap: 5px;
+}.container-elemento{
+    width: 100%;
+    height: 100%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    flex-direction: column;
+}
+td{
+    width: 5%;
+    height: 8%; 
+}
+#espaco{
+    width: 5%;
+    height: 10vh; 
+
+}
+     
+ div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+
+
+
+    
+ }
+.cor{
+    
+    width: 20px;
+    height: 20px;
+    
+ }
+ div li{
+      
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+ }
+.nao-metal{
+    background-color: green;
+}
+.gasnobre{
+    background-color: cyan;
+}
+.metais-alcalinos{
+    background-color: orange;
+}
+.metais-alcalinos-terrosos{
+    background-color: yellow;
+}
+.metais-de-transição{
+    background-color: red;
+}
+.semimetais{
+    background-color: grey;
+}
+.Halogênios{
+     background-color: #03dbfc;
+}
+.outros-metais{
+    background-color: #065c6b;
+}
+.Lantanídeos{
+    background-color: #404da8;
+}
+.Actinídios{
+    background-color: pink;
+}
+  
+
+
+ 
+
+ 
